@@ -55,6 +55,8 @@ h2{font-size:clamp(26px,3.6vw,34px);margin:0 0 8px}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
 .card.feature{grid-column:1/-1}
+.grid.two{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+@media (max-width:400px){.grid.two{grid-template-columns:1fr}}
 @media (min-width:860px){.card.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}}
 .card img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
 .card h3{margin:0 0 4px;font-size:21px}
@@ -125,7 +127,7 @@ svg.i{width:18px;height:18px;fill:currentColor;flex:none}
     <div class="wrap">
       <h2 id="projects-h">AI agent &amp; LLM projects</h2>
       <p class="sub">Each project has an eval set, tests and its full code on GitHub.</p>
-      <div class="grid">
+      <div class="grid two">
 
         <article class="card">
           <span class="tag">AI Agent · NL2SQL</span>
