@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hesham Ashraf | AI Engineer &amp; AI Agent Engineer</title>
+<meta name="description" content="Portfolio of Hesham Ashraf, AI Engineer and AI Agent Engineer in Cairo, Egypt. LangGraph agents, RAG systems, AI security and automation.">
+<meta property="og:title" content="Hesham Ashraf | AI Engineer &amp; AI Agent Engineer">
+<meta property="og:description" content="LangGraph agents, RAG systems, AI agent security and automation. Projects with evals, tracing and code on GitHub.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heshamashrf93.github.io/">
+<meta name="theme-color" content="#0b1f24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f24'/%3E%3Ctext x='50%25' y='56%25' font-family='Arial' font-weight='700' font-size='28' fill='%232dd4bf' text-anchor='middle' dominant-baseline='middle'%3EHA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#08171b;--bg2:#0b1f24;--card:#10292f;--line:#1d3f47;
+  --text:#e8f3f2;--muted:#a7c3c1;--accent:#2dd4bf;--accent2:#5eead4;--ink:#04201c;
+  --radius:16px;--max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent2);text-underline-offset:3px}
+a:hover{color:#99f6e4}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;font-weight:700;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:5;background:rgba(8,23,27,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:800;color:var(--text);text-decoration:none;letter-spacing:.3px}
+.brand span{color:var(--accent)}
+nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--text)}
+.hero{padding:84px 0 56px;background:radial-gradient(900px 400px at 85% -10%,rgba(45,212,191,.16),transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg))}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 14px}
+.role{font-size:clamp(19px,2.6vw,24px);color:var(--accent2);margin:0 0 18px;font-weight:600}
+.lead{max-width:720px;color:var(--muted);font-size:18px;margin:0 0 28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 30px}
+.chips li{border:1px solid var(--line);background:rgba(16,41,47,.7);padding:5px 12px;border-radius:999px;font-size:14px;color:var(--text)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--ink)}
+.btn.primary:hover{background:var(--accent2);color:var(--ink)}
+.btn.ghost{color:var(--accent2)}
+.btn.ghost:hover{background:rgba(45,212,191,.1)}
+section{padding:64px 0;border-top:1px solid rgba(29,63,71,.5)}
+h2{font-size:clamp(26px,3.6vw,34px);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 32px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+.card.feature{grid-column:1/-1}
+@media (min-width:860px){.card.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}}
+.card img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+.card h3{margin:0 0 4px;font-size:21px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.card p{color:var(--muted);margin:8px 0}
+.card ul.points{margin:8px 0 12px;padding-left:20px;color:var(--text)}
+.card ul.points li{margin:4px 0}
+.metric{color:var(--accent2);font-weight:700}
+.stack{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:10px 0 16px}
+.stack li{font-size:12.5px;background:rgba(45,212,191,.09);color:#b9f3ea;border-radius:6px;padding:3px 8px}
+.links{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap;font-weight:600}
+.skills{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.skills h3{font-size:16px;color:var(--accent);margin:0 0 8px}
+.skills ul{margin:0;padding-left:18px;color:var(--muted)}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.timeline li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.timeline .when{color:var(--accent);font-size:14px;font-weight:700}
+.timeline h3{margin:2px 0;font-size:18px}
+.timeline p{margin:4px 0;color:var(--muted)}
+.contact{text-align:center}
+.contact .btns{justify-content:center}
+footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+svg.i{width:18px;height:18px;fill:currentColor;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Hesham<span>.</span>Ashraf</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#more">More work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Cairo, Egypt · Open to remote roles</p>
+      <h1>Hesham Ashraf</h1>
+      <p class="role">AI Engineer &amp; AI Agent Engineer</p>
+      <p class="lead">I build LLM applications and AI agents in Python that are measured, traced and secured: a database agent that answers questions in plain Arabic or English, a security scanner for AI agents, and a RAG tutor that answers only from course material.</p>
+      <ul class="chips" aria-label="Core tools">
+        <li>LangGraph</li><li>LangChain</li><li>LangSmith</li><li>RAG</li><li>FastAPI</li><li>PostgreSQL</li><li>Qdrant</li><li>n8n</li><li>Docker</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn ghost" href="https://github.com/HeshamAshrf93" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hesham-ashrf" rel="noopener">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 id="projects-h">AI agent &amp; LLM projects</h2>
+      <p class="sub">Each project has an eval set, tests and its full code on GitHub.</p>
+      <div class="grid">
+
+        <article class="card">
+          <span class="tag">AI Agent · NL2SQL</span>
+          <h3>Data Agent</h3>
+          <p>Ask a database in plain language. A LangGraph agent turns Arabic, Franco-Arabic or English questions into safe read-only SQL, then returns the number, table, chart and an exportable report.</p>
+          <ul class="points">
+            <li><span class="metric">92%</span> accuracy on unseen questions; refused all <span class="metric">24</span> red-team prompts</li>
+            <li>SQL validator, masked views, PII redaction, append-only audit log</li>
+            <li>Policy answers with the source clause (RAG); automatic fallback across 5 free LLMs</li>
+          </ul>
+          <ul class="stack" aria-label="Tools"><li>Python</li><li>LangGraph</li><li>PostgreSQL</li><li>sqlglot</li><li>Streamlit</li><li>Docker Compose</li><li>pytest</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/data-agent" rel="noopener">Code on GitHub<span class="sr"> (Data Agent)</span></a></div>
+        </article>
+
+        <article class="card">
+          <span class="tag">AI Security · Red teaming</span>
+          <h3>Agent Shield</h3>
+          <p>A security scanner for AI agents. It attacks LangGraph agents or any HTTP chat endpoint in Egyptian Arabic, Franco-Arabic and English, then reports each weakness with a fix.</p>
+          <ul class="points">
+            <li>Prompt injection, system-prompt leakage, PII leaks and excessive agency, mapped to the OWASP LLM Top 10</li>
+            <li>Detected <span class="metric">19 of 20</span> planted vulnerabilities with <span class="metric">0</span> false alarms on a holdout set</li>
+            <li>Security-tested my own Data Agent: 0 findings in 68 scored attacks</li>
+          </ul>
+          <ul class="stack" aria-label="Tools"><li>Python</li><li>LangGraph</li><li>LangSmith</li><li>LLM-as-judge</li><li>FastAPI</li><li>pytest</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/agent-shield" rel="noopener">Code on GitHub<span class="sr"> (Agent Shield)</span></a></div>
+        </article>
+
+        <article class="card feature">
+          <div>
+            <span class="tag">RAG · Education</span>
+            <h3>Mo3ed: RAG Course Tutor</h3>
+            <p>An AI tutor that answers Arabic and English questions only from course PDFs, cites the source page and declines when the material has no answer.</p>
+            <ul class="points">
+              <li>Correct page in the top 3 for <span class="metric">21/21</span> test questions; <span class="metric">9/9</span> off-topic questions declined</li>
+              <li>FastAPI service with Qdrant hybrid search (dense + BM25), API-key auth, rate limits and cost tracking</li>
+              <li>Docker image built and tested in GitHub Actions</li>
+            </ul>
+            <ul class="stack" aria-label="Tools"><li>LangChain</li><li>Qdrant</li><li>FastAPI</li><li>RAGAS</li><li>Langfuse</li><li>Docker</li></ul>
+            <div class="links"><a href="https://github.com/HeshamAshrf93/course-tutor-rag" rel="noopener">Code on GitHub<span class="sr"> (Mo3ed)</span></a></div>
+          </div>
+          <img src="assets/mo3ed.webp" width="960" height="707" loading="lazy" decoding="async" alt="Mo3ed web interface answering an Egyptian Arabic question about stacks and queues with page citations from the course">
+        </article>
+
+        <article class="card feature">
+          <div>
+            <span class="tag">AI Agent · WhatsApp</span>
+            <h3>Clinic Booking Agent</h3>
+            <p>A WhatsApp AI agent that books, lists and cancels clinic appointments in Egyptian Arabic or English. The LLM decides what to do; Python code decides whether it is allowed.</p>
+            <ul class="points">
+              <li>Tool calling against a live schedule, with guardrails enforced in code, not in the prompt</li>
+              <li>Signed Meta webhook, message dedupe, and Gemini with a Groq backup</li>
+            </ul>
+            <ul class="stack" aria-label="Tools"><li>Python</li><li>FastAPI</li><li>Function calling</li><li>Gemini</li><li>Groq</li><li>WhatsApp Cloud API</li></ul>
+            <div class="links"><a href="https://github.com/HeshamAshrf93/clinic-booking-agent" rel="noopener">Code on GitHub<span class="sr"> (Clinic Booking Agent)</span></a></div>
+          </div>
+          <img src="assets/clinic-booking-agent.webp" width="960" height="750" loading="lazy" decoding="async" alt="Browser demo in a phone frame showing appointment booking conversations in Arabic and English">
+        </article>
+
+        <article class="card">
+          <span class="tag">RAG · LLM grading</span>
+          <h3>Barmagti AI</h3>
+          <p>Two AI features for an Arabic programming course platform: a study assistant that answers only from the curriculum with the source lesson, and a homework grader that gives a score and feedback against the teacher's rubric.</p>
+          <ul class="stack" aria-label="Tools"><li>LangChain.js</li><li>Gemini</li><li>Cloudflare Workers</li><li>Firebase Auth</li><li>Zod</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/barmagti-ai" rel="noopener">Code on GitHub<span class="sr"> (Barmagti AI)</span></a></div>
+        </article>
+
+        <article class="card">
+          <span class="tag">AI automation</span>
+          <h3>PhysioFlow</h3>
+          <p>Automates session reports for a physical therapy practice: therapists log a visit, the Claude API writes a structured report, and it is emailed to the referring doctor automatically.</p>
+          <ul class="stack" aria-label="Tools"><li>Claude API</li><li>Firebase Functions</li><li>Firestore</li><li>Nodemailer</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/physioflow" rel="noopener">Code on GitHub<span class="sr"> (PhysioFlow)</span></a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <h2 id="more-h">More work</h2>
+      <p class="sub">Apps, business analysis and design.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Desktop app</span>
+          <h3>One Dental Care</h3>
+          <p>Practice management system for a dental clinic: patients, appointments, treatment plans, billing, inventory and reports, with role-based access.</p>
+          <ul class="stack" aria-label="Tools"><li>Electron</li><li>React</li><li>Flutter</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/one-dental-care" rel="noopener">Code on GitHub<span class="sr"> (One Dental Care)</span></a></div>
+        </article>
+        <article class="card">
+          <span class="tag">Business analysis</span>
+          <h3>TeleLine: Telecom CRM</h3>
+          <p>CRM with intelligent ticket routing, complaint handling and SLA monitoring. Delivered the BRD and SRS as the business analyst.</p>
+          <ul class="stack" aria-label="Tools"><li>BRD</li><li>SRS</li><li>n8n</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/Telecom-CRM-System-with-Intelligent-Automation--TeleLine" rel="noopener">Docs on GitHub<span class="sr"> (TeleLine)</span></a></div>
+        </article>
+        <article class="card">
+          <span class="tag">UI/UX design</span>
+          <h3>Food Point</h3>
+          <p>End-to-end UI/UX design for a food delivery app, from user research and flows to high-fidelity prototypes.</p>
+          <ul class="stack" aria-label="Tools"><li>Figma</li><li>Miro</li><li>Notion</li></ul>
+          <div class="links"><a href="https://github.com/HeshamAshrf93/food-point-delivery-app" rel="noopener">Files on GitHub<span class="sr"> (Food Point)</span></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h">Skills</h2>
+      <p class="sub">What I use to build and ship AI systems.</p>
+      <div class="skills">
+        <div><h3>LLM &amp; Agents</h3><ul><li>LangGraph, LangChain, LangSmith</li><li>Function calling, structured output</li><li>RAG, embeddings, hybrid search, Qdrant</li><li>Gemini, Claude, OpenAI and Groq APIs</li><li>n8n workflow automation</li></ul></div>
+        <div><h3>Evaluation &amp; AI Security</h3><ul><li>Eval datasets, LLM-as-judge</li><li>Red teaming, OWASP LLM Top 10</li><li>Prompt-injection guards, PII redaction</li><li>Tracing: LangSmith, Langfuse</li></ul></div>
+        <div><h3>Programming &amp; Data</h3><ul><li>Python: FastAPI, Pandas, NumPy, pytest</li><li>SQL, PostgreSQL</li><li>JavaScript / Node.js</li><li>REST APIs, webhooks, Power BI</li></ul></div>
+        <div><h3>ML &amp; Deployment</h3><ul><li>TensorFlow / Keras, transfer learning</li><li>scikit-learn</li><li>Docker, GitHub Actions</li><li>Cloudflare, Firebase, Supabase</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h">Experience &amp; education</h2>
+      <p class="sub">Training, freelance work and studies.</p>
+      <ol class="timeline">
+        <li><span class="when">04/2024 – 06/2024</span><h3>Machine Learning Trainee, DEPI (Microsoft ML Track)</h3><p>Built an image classifier for 12 Egyptian tourist attractions with transfer learning on VGG16. Selected among the top 63 trainees nationwide and honored at the graduation ceremony by Egypt's Minister of Communications &amp; IT.</p></li>
+        <li><span class="when">2025 – Present</span><h3>Freelance AI &amp; Automation Engineer</h3><p>AI agents, WhatsApp automation and data projects for clients, including a customer churn prediction model in Python.</p></li>
+        <li><span class="when">07/2023</span><h3>B.Sc. Computer Science, Arab Academy for Science, Technology &amp; Maritime Transport</h3><p>Aswan, Egypt.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Let's work together</h2>
+      <p class="sub">Open to remote AI Engineer and AI Agent Engineer roles. Available to start immediately.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:heshamashrf28@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hesham-ashrf" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/HeshamAshrf93" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Hesham Ashraf · Built with plain HTML and CSS</div>
+</footer>
+</body>
+</html>
